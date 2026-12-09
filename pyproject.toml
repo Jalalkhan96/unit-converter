@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unit-converter"
+version = "1.0.0"
+description = "Unit converter CLI: length, weight and temperature conversions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jalal Khan" }]
+keywords = ["units", "converter", "length", "weight", "temperature", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+]
+
+[project.scripts]
+unit-converter = "unit_converter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["unit_converter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
